@@ -138,7 +138,7 @@ Trained an **nnU-Net v2** full-resolution model on **BraTS 2021** across **four 
 ![SQLite](assets/badges/t-sqlite.svg)
 ![CUDA](assets/badges/t-cuda.svg)
 
-> 🔒 Repository opens after degree completion (academic policy)
+[View the code and trained models](https://github.com/MuhammadAbdullahWasim/NEURA)
 
 <br/>
 
